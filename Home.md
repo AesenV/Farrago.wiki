@@ -2,3 +2,11 @@ Farrago is self-documenting; hold Shift while hovering over an item to see an ex
 
 ## Known Modpacks using Farrago
 - Fondue
+
+<!--
+To add your modpack to the list above, just put a - followed by it's name. Example:
+    - My Awesome Modpack
+If it has a homepage:
+    - [My Awesome Modpack](http//awesome-pack.example.com/)
+Thanks for updating the list! It's nice to have a reference of who's using the mod.
+-->
