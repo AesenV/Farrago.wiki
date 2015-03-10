@@ -1,6 +1,7 @@
 Farrago is self-documenting; hold Shift while hovering over an item to see an explanation.
 
 ## Known Modpacks using Farrago
+(If a modpack doesn't have a link, it's private and is only here for reference.)
 - Fondue
 
 <!--
